@@ -63,5 +63,26 @@ export const templates: { [key: string]: { name: string; startDate: string; endD
       startDate: "2026-11-16",
       endDate: "2027-02-07",
     },
+    /* 2027 dates */
+    {
+      name: "Full Academic Year, 2027",
+      startDate: "2027-02-22",
+      endDate: "2027-11-07",
+    },
+    {
+      name: "Trimester 1, 2027",
+      startDate: "2027-02-22",
+      endDate: "2027-06-20",
+    },
+    {
+      name: "Trimester 2, 2027",
+      startDate: "2027-07-05",
+      endDate: "2027-11-07",
+    },
+    {
+      name: "Trimester 3, 2027",
+      startDate: "2027-11-15",
+      endDate: "2028-02-06",
+    },
   ],
 };
