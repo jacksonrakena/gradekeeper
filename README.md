@@ -65,4 +65,4 @@ Home page:
 
 ### Copyright
 
-Gradekeeper is &copy; 2022&mdash;2025 Jackson Rakena and contributors.
+Gradekeeper is &copy; 2022&mdash;2027 Jackson Rakena and contributors.
